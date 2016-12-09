@@ -1,6 +1,7 @@
 # SendCommand Intent
 
 * Action code: <code>com.openvehicles.OVMS.SendCommand</code>
+* Result: <code>com.openvehicles.OVMS.CommandResult</code> (see [[Update Broadcast Intent data]])
 
 | Type | Name | Example |
 | ---- | ---- | ------- |
