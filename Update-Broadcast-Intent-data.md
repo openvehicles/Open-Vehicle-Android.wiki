@@ -1,6 +1,7 @@
 # Car Update Broadcast Intent
 
 * Intent Action: <code>com.openvehicles.OVMS.Update</code>
+* Intent Action: <code>com.openvehicles.OVMS.CommandResult</code>
 
 ## Message
 
