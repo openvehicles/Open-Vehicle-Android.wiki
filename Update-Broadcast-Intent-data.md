@@ -25,16 +25,20 @@
 | ---- | ---- | ------- |
 | Double | car_12vline_ref | 13.5 |
 | Double | car_12vline_voltage | 13.4 |
+| Double | car_12v_current | 20.25 |
 | Boolean | car_alarm_sounding | false |
-| Integer | car_altitude | 346 |
+| Double | car_altitude | 346.1 |
 | Boolean | car_awake | false |
 | Double | car_battery_cac | 96.87 |
+| Double | car_battery_cac_ref | 108.0 |
+| Double | car_battery_cac_percent | 89.69 |
+| Float | car_soh | 91.2 |
 | Double | car_battery_voltage | 57.7 |
 | Boolean | car_bonnet_open | false |
 | Integer | car_canwrite | 1 |
 | String | car_capabilities | C6,C20-24,C200-210,C1-6,C40-41,C49 |
-| Integer | car_charge_current | 0 |
-| Integer | car_charge_currentlimit | 15 |
+| Float | car_charge_current | 0.0 |
+| Float | car_charge_currentlimit | 15.0 |
 | Integer | car_charge_duration | 1475 |
 | Integer | car_chargeestimate | -1 |
 | Integer | car_chargefull_minsremaining | 33 |
@@ -44,7 +48,7 @@
 | Integer | car_chargelimit_minsremaining_soc | 0 |
 | Integer | car_chargelimit_rangelimit | 35 |
 | Integer | car_chargelimit_soclimit | 95 |
-| Integer | car_charge_linevoltage | 0 |
+| Float | car_charge_linevoltage | 233.5 |
 | Integer | car_charge_mode | 1 |
 | String | car_charge_mode_label | storage |
 | Integer | car_charge_plugtype | 0 |
@@ -55,8 +59,9 @@
 | Boolean | car_charge_timer | false |
 | Boolean | car_charging_12v | false |
 | Boolean | car_charging | false |
-| Integer | car_direction | 92 |
+| Double | car_direction | 92.24 |
 | String | car_distance_units | K |
+| Integer | car_drivemode | 0 |
 | String | car_firmware | 2.9.1/RT3.8.2/V2/RTP8 |
 | Boolean | car_frontleftdoor_open | false |
 | Boolean | car_frontrightdoor_open | false |
@@ -72,21 +77,22 @@
 | Double | car_latitude | 56.765432 |
 | Boolean | car_locked | false |
 | Double | car_longitude | 7.898765 |
-| Integer | car_odometer | 416494 |
+| Float | car_odometer | 416494 |
 | Long | car_parked_seconds | 19348 |
 | String | car_parked_time | 2016-12-08 17:52:41 |
 | Boolean | car_pilot_present | false |
-| Integer | car_range_estimated | 43 |
-| Integer | car_range_ideal | 61 |
+| Float | car_range_estimated | 43.1 |
+| Float | car_range_ideal | 61.8 |
 | Integer | car_range_ideal_max | 64 |
-| Integer | car_soc | 95 |
-| Integer | car_speed | 0 |
+| Float | car_soc | 95.2 |
+| Double | car_speed | 55.12 |
+| Double | car_power | 14.85 |
 | Boolean | car_started | false |
-| Integer | car_temp_ambient | -127 |
-| Integer | car_temp_battery | 11 |
-| Integer | car_temp_charger | 24 |
-| Integer | car_temp_motor | 17 |
-| Integer | car_temp_pem | 9 |
+| Float | car_temp_ambient | -127 |
+| Float | car_temp_battery | 11 |
+| Float | car_temp_charger | 24 |
+| Float | car_temp_motor | 17 |
+| Float | car_temp_pem | 9 |
 | Double | car_tpms_fl_p | 0.0 |
 | Double | car_tpms_fl_t | 0.0 |
 | Double | car_tpms_fr_p | 0.0 |
@@ -95,10 +101,23 @@
 | Double | car_tpms_rl_t | 0.0 |
 | Double | car_tpms_rr_p | 0.0 |
 | Double | car_tpms_rr_t | 0.0 |
-| Integer | car_tripmeter | 0 |
+| Float | car_tripmeter | 123.11 |
+| Float | car_energyused | 12.4 |
+| Float | car_energyrecd | 1.8 |
 | Boolean | car_trunk_open | false |
 | Boolean | car_valetmode | false |
 | String | car_vin | 123456789 |
 | Integer | server_carsconnected | 1 |
+
+
+### Renault Twizy specific
+
+| Type | Name | Example |
+| ---- | ---- | ------- |
+| Integer | rt_cfg_type | 0 |
+| Integer | rt_cfg_profile_user | 1 |
+| Integer | rt_cfg_profile_cfgmode | 2 |
+| Integer | rt_cfg_unsaved | 0 |
+| Integer | rt_cfg_applied | 1 |
 
 
