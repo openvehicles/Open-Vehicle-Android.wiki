@@ -3,3 +3,6 @@
 * [[Update Broadcast Intent data]]
 * [[SendCommand Broadcast Intent data]]
 
+== Extras ==
+
+* [[Automagic Flows & Widgets]]
