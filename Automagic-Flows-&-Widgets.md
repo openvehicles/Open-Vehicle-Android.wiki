@@ -1,5 +1,3 @@
-# Automagic Flows & Widgets
-
 Automagic for Android is a very feature rich yet simple to use automation and scripting tool. As it also allows to create custom widgets with a builtin editor, it's a good base for custom OVMS extensions.
 
 See https://automagic4android.com/en/ for details.
