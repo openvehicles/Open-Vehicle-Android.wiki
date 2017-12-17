@@ -4,7 +4,7 @@ See https://automagic4android.com/en/ for details.
 
 Automagic can export & import all script and widget definitions.
 
-## Base flows & widgets
+# Base flows & widgets
 
 * [OVMS.Base.xml](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/OpenVehicleApp/extras/Automagic/OVMS.Base.xml)
   * Flow "OVMS.Update": basic Intent listener, reading extras into Automagic global variables
@@ -16,3 +16,7 @@ Automagic can export & import all script and widget definitions.
     * ![Widget2 screenshot](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/OpenVehicleApp/extras/Automagic/Widget2.png)
     * …and reacting on charge state etc.
 
+
+# Forum links
+
+* [German Twizy forum: OVMS Android Scripts](https://www.twizy-forum.de/ovms/82789-ovms-android-scripts)
