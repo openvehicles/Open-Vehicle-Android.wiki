@@ -1,5 +1,7 @@
 == Open Vehicles Android App ==
 
+* [[History]]
+
 * [[Update Broadcast Intent data]]
 * [[SendCommand Broadcast Intent data]]
 
