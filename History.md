@@ -1,3 +1,7 @@
+# Version 3.12.3 (2018-01-06)
+
+- Crash fixes from Play Store reports
+
 # Version 3.12.2 (2018-01-02)
 
 - Google Play Services enforcement replaced by cancellable reminder dialog
