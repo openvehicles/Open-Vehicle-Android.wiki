@@ -1,3 +1,10 @@
+# Version 3.12.4 (2018-04-28)
+
+- V3 support: allow command responses without text
+- UI crash hardening
+- OCM fetch & parse crash hardening
+- CarData: accept any distance unit beginning with "M" for miles
+
 # Version 3.12.3 (2018-01-06)
 
 - Crash fixes from Play Store reports
