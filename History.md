@@ -1,3 +1,12 @@
+# Version 3.12.5 (2018-09-28)
+
+- Layout & menu optimizations
+- Nissan e-NV200 images by Glyn Hudson
+- "About" dialog with links to project site & privacy policy
+- Extended info & car menus
+- Mitsubishi i-MiEV images by Florian Schröder
+- Minor build config updates & fixes
+
 # Version 3.12.4 (2018-04-28)
 
 - V3 support: allow command responses without text
