@@ -1,3 +1,12 @@
+# Version 3.12.6 (2018-10-07)
+
+- Android 8 support fixes
+- i-MiEV: show quick charging status
+- Battery statistics: skip invalid pack records from reboots
+- Map: add half range (point of no return) circles
+- Command input: fixed monospace & auto correction
+- Ajustable notifications font size
+
 # Version 3.12.5 (2018-09-28)
 
 - Layout & menu optimizations
