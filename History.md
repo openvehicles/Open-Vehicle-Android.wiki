@@ -1,3 +1,7 @@
+# Version 3.12.7 (2018-10-08)
+
+- Maps plugin setMyLocationEnabled() crash workaround
+
 # Version 3.12.6 (2018-10-07)
 
 - Android 8 support fixes
