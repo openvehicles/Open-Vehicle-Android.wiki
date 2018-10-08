@@ -1,3 +1,7 @@
+# Version 3.12.8 (2018-10-08)
+
+- Background service fix for Android 8 & 9
+
 # Version 3.12.7 (2018-10-08)
 
 - Maps plugin setMyLocationEnabled() crash workaround
