@@ -1,3 +1,8 @@
+# Version 3.12.9 (2019-04-07)
+
+- Smart ED support
+- Kia e-Niro support
+
 # Version 3.12.8 (2018-10-08)
 
 - Background service fix for Android 8 & 9
