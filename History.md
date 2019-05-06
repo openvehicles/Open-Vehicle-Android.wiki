@@ -1,3 +1,8 @@
+# Version 3.12.10 (2019-05-06)
+
+- Twizy: 16 cell battery support
+- Leaf: A/C button also for V3 modules
+
 # Version 3.12.9 (2019-04-07)
 
 - Smart ED support
