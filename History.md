@@ -1,3 +1,11 @@
+# Version 3.12.11 (2019-08-31)
+
+- Added energy counters to car & info fragment
+- Added trip to info fragment
+- SmartEQ images added
+- SmartED: change Valet text
+- Fix charging current text wrapping #74
+
 # Version 3.12.10 (2019-05-06)
 
 - Twizy: 16 cell battery support
