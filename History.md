@@ -1,3 +1,14 @@
+# Version 3.12.13 (2019-09-22)
+
+- Harden against malformed OCM data / workaround for SDK 28 SQLite corruption
+
+# Version 3.12.12 (2019-09-20)
+
+- Workaround for startService() crash on Android 8
+- Update app to target sdk 28
+- Fix for issue #79 by @Timopen
+- Add Hyundai Kona EV graphics
+
 # Version 3.12.11 (2019-08-31)
 
 - Added energy counters to car & info fragment
