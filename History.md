@@ -1,3 +1,9 @@
+# Version 3.13.0 (2019-10-14)
+
+- Renault Zoe support & images
+- Updated Smart support & images
+- TPMS pressures in BAR units when Kilometers selected
+
 # Version 3.12.13 (2019-09-22)
 
 - Harden against malformed OCM data / workaround for SDK 28 SQLite corruption
