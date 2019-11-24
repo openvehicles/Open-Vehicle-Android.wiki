@@ -1,3 +1,11 @@
+# Version 3.13.1 (2019-11-24)
+
+- Change TPMS units to be configurable
+- Add dedicated 12V display for all vehicles
+- Fix missing charge current limit info
+- Cloak passwords in parameter editor
+- Fix some spelling
+
 # Version 3.13.0 (2019-10-14)
 
 - Renault Zoe support & images
