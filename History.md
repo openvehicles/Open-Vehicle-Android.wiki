@@ -1,3 +1,7 @@
+# Version 3.13.2 (2019-11-27)
+
+- Update OpenChargeMap API to https
+
 # Version 3.13.1 (2019-11-24)
 
 - Change TPMS units to be configurable
