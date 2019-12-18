@@ -1,6 +1,7 @@
 # SendCommand Intent
 
 * Action code: <code>com.openvehicles.OVMS.SendCommand</code>
+* Note: the call changes the active vehicle as necessary. If you want to execute a command without changing the vehicle, save the previous vehicle (see update broadcast) and issue a second command to switch back.
 
 | Type | Name | Example |
 | ---- | ---- | ------- |
