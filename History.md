@@ -3,6 +3,30 @@ Note: you can download the APK files of the current and previous releases from: 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
 
+# Version 3.15.0 (2019-12-21)
+
+  * Notifications: optional filtering by current vehicle selection
+  * Fix application context dependency of ApiService
+  * Add vehicle label to push notification title
+  * Drop notifications for vehicles no longer registered with the App
+  * Revert to dismissing "connection lost" dialog also on data update
+  * Quick vehicle changing (slide image on info page)
+  * Fix IllegalState exceptions from startService() calls on Android >= 8
+  * Battery charts: fix crash on invalid highlight set number
+  * MPAndroidChart: upgrade to v3.1.0
+  * 12V history: chart X axis time based (= independent of update frequency)
+  * 12V history: omit ambient temperature if unavailable
+  * Support leaf_carlights.png
+  * Move car specific data tweaks from CarFragment to CarData
+  * Add initial leaf_carlights
+  * Added new Leaf & Leaf 2 images by Daniel Öster to selector
+  * Add 2nd Generation LEAF images
+  * Compress overlay images without any quality loss
+  * Add proper overlay and map image for env200
+  * Compress all car images
+  * Add LEAF 'Planet Blue'
+  * Remove fuzzy pixels and optimize filesize
+
 # Version 3.14.0 (2019-12-14)
 
   * OpenChargeMap reader: raise network timeouts, add error feedback
