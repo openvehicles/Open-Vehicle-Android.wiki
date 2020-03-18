@@ -3,6 +3,12 @@ Note: you can download the APK files of the current and previous releases from: 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
 
+# Version 3.16.1 (2020-03-18)
+
+  * VW e-Up! / Seat Mii electric / Škoda CitiGOe IV
+  * More image optimizations for vehicles & icons
+
+
 # Version 3.15.0 (2019-12-21)
 
   * Notifications: optional filtering by current vehicle selection
