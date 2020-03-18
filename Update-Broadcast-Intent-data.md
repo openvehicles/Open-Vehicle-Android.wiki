@@ -90,6 +90,7 @@
 | Boolean | car_started | false |
 | Float | car_temp_ambient | -127 |
 | Float | car_temp_battery | 11 |
+| Float | car_temp_cabin | 21 |
 | Float | car_temp_charger | 24 |
 | Float | car_temp_motor | 17 |
 | Float | car_temp_pem | 9 |
