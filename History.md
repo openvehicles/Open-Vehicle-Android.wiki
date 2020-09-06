@@ -2,6 +2,12 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 3.17.1 (2020-09-06)
+
+  * New vehicle: MG ZS EV
+  * VW UpMiiGo update & climate control
+  * Android library updates
+
 
 # Version 3.16.2 (2020-07-01)
 
