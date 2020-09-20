@@ -2,6 +2,14 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 3.17.2 (2020-09-20)
+
+  * MG ZS EV: improved car overlay images
+  * VW UpMiiGo: added car overlay images
+  * Nissan Leaf: display main battery voltage
+  * All vehicles: display cabin temperature if supported
+
+
 # Version 3.17.1 (2020-09-06)
 
   * New vehicle: MG ZS EV
