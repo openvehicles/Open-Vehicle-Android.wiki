@@ -8,6 +8,7 @@ To install an App from an APK file, you need to allow installing from "unknown s
   * VW UpMiiGo: added car overlay images
   * Nissan Leaf: display main battery voltage
   * All vehicles: display cabin temperature if supported
+  * Minor fixes
 
 
 # Version 3.17.1 (2020-09-06)
