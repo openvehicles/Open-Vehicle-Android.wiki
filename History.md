@@ -2,6 +2,15 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 3.17.3 (2020-12-28)
+
+  * Overall image size optimizations
+  * Volt/Ampera: images for doors, lighting, charge port
+  * Nicer light images for VW e-Up / Mii / Citigo
+  * Add "car_hvac_on" flag to Update Broadcast Intent
+  * Add car service interval info if available
+
+
 # Version 3.17.2 (2020-09-20)
 
   * MG ZS EV: improved car overlay images
