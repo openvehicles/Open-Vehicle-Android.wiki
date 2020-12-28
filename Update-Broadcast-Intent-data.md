@@ -72,6 +72,7 @@
 | String | car_gsm_lock | TMO D |
 | Boolean | car_handbrake_on | false |
 | Boolean | car_headlights_on | false |
+| Boolean | car_hvac_on | false |
 | Long | car_lastupdated_seconds | 0 |
 | String | car_lastupdated_time | 2016-12-08 23:15:09 |
 | Double | car_latitude | 56.765432 |
