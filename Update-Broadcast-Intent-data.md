@@ -85,6 +85,8 @@
 | Float | car_range_estimated | 43.1 |
 | Float | car_range_ideal | 61.8 |
 | Integer | car_range_ideal_max | 64 |
+| Integer | car_servicedays | 283 |
+| Integer | car_servicedist | -1 |
 | Float | car_soc | 95.2 |
 | Double | car_speed | 55.12 |
 | Double | car_power | 14.85 |
