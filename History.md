@@ -2,6 +2,15 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 3.18.1 (2021-02-10)
+
+  * Show charge input power & loss if available
+  * Support new TPMS 'Y' record, adding health & alert states
+  * Add car_auxiliary_12v state data & broadcast
+  * Fix UpMiiGo images
+  * Fix service info
+
+
 # Version 3.17.3 (2020-12-28)
 
   * Overall image size optimizations
