@@ -8,3 +8,7 @@
 == Extras ==
 
 * [[Automagic Flows & Widgets]]
+
+== Development ==
+
+* [[Adding Vehicle Images]]
