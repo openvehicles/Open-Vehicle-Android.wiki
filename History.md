@@ -2,6 +2,16 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 3.19.1 (2021-12-24)
+
+  * Add Renault Kangoo
+  * Add Maxus eDeliver 3
+  * Add BMW i3
+  * Nissan Leaf image improvements
+  * Add charge speed to battery info page
+  * Twizy: hide charge power input & loss (unavailable)
+
+
 # Version 3.18.1 (2021-02-10)
 
   * Show charge input power & loss if available
