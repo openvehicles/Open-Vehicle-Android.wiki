@@ -51,4 +51,5 @@ Example:
 2. Add the outline image case to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L543
 3. If any, add functional overlays to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L841
 4. Add the map icon case to method `update()` in `ui/FragMap.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/FragMap.java#L523
+5. Add the map icon case to method `onMessageReceived()` in `receiver/MyGcmListenerService.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/receiver/MyGcmListenerService.java#L135
 
