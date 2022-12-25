@@ -2,15 +2,6 @@
 
 * Intent Action: <code>com.openvehicles.OVMS.Update</code>
 
-## Message
-
-| Type | Name | Example |
-| ---- | ---- | ------- |
-| String | msg_code | L |
-| String | msg_data | 56.765432,7.898765,102,406,1,97,0,0 |
-| String | msg_notify_class | A |
-| String | msg_notify_text | Charging Stopped… |
-
 ## Connection
 
 | Type | Name | Example |
@@ -54,15 +45,20 @@
 | Integer | car_charge_plugtype | 0 |
 | Boolean | car_chargeport_open | true |
 | Double | car_charge_power_kw | 0.0 |
+| Float | car_charge_power_input_kw | 0.0 |
+| Float | car_charger_efficiency | 100.0 |
+| Double | car_charge_power_loss_kw | 0.0 |
 | Integer | car_charge_state | 21 |
 | String | car_charge_state_label | stopped |
 | Boolean | car_charge_timer | false |
 | Boolean | car_charging_12v | false |
+| Boolean | car_auxiliary_12v | false |
 | Boolean | car_charging | false |
 | Double | car_direction | 92.24 |
 | String | car_distance_units | K |
 | Integer | car_drivemode | 0 |
-| String | car_firmware | 2.9.1/RT3.8.2/V2/RTP8 |
+| String | car_firmware | 3.3.003-208-g64287ad7/factory/edge (build idf v3.3.4-849-g6e214dc335 Dec 11 2022 10:27:52) |
+| String | car_hardware | OVMS WIFI BLE BT cores=2 rev=ESP32/3; MODEM SIM7600 |
 | Boolean | car_frontleftdoor_open | false |
 | Boolean | car_frontrightdoor_open | false |
 | Integer | car_gps_lock | 1 |
@@ -90,6 +86,8 @@
 | Float | car_soc | 95.2 |
 | Double | car_speed | 55.12 |
 | Double | car_power | 14.85 |
+| Float | car_inv_power_motor | 15.24 |
+| Float | car_inv_efficiency | 97.4 |
 | Boolean | car_started | false |
 | Float | car_temp_ambient | -127 |
 | Float | car_temp_battery | 11 |
@@ -105,6 +103,11 @@
 | Double | car_tpms_rl_t | 0.0 |
 | Double | car_tpms_rr_p | 0.0 |
 | Double | car_tpms_rr_t | 0.0 |
+| StringArray | car_tpms_wheelname | "FL","FR","RL","RR" |
+| DoubleArray | car_tpms_pressure | 253,262,223,259 |
+| DoubleArray | car_tpms_temp | 45,46,44,45 |
+| DoubleArray | car_tpms_health | 100,99,84,97 |
+| IntArray | car_tpms_alert | 0,0,1,0 |
 | Float | car_tripmeter | 123.11 |
 | Float | car_energyused | 12.4 |
 | Float | car_energyrecd | 1.8 |
@@ -123,5 +126,20 @@
 | Integer | rt_cfg_profile_cfgmode | 2 |
 | Integer | rt_cfg_unsaved | 0 |
 | Integer | rt_cfg_applied | 1 |
+
+
+### KWGT KustomWidget
+
+KustomWidget gets basically the same variables as described above, with these caveats:
+
+  * KustomWidget does not support typed variables, so all values will be sent in their
+    string representation. KWGT can & will interpret these accordingly depending on
+    the context / function applied, so you normally don't need to take care about
+    conversions or special values.
+  * Arrays are not supported by KWGT, so these are sent rolled out in separate variables
+    using this scheme:
+    * `<varname>_cnt` = element count
+    * `<varname>_<i>` = values of elements, i starting at 1
+
 
 
