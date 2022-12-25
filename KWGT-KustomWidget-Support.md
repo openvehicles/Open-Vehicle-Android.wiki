@@ -33,6 +33,8 @@ To invoke a stored command from KWGT:
 
 Note: the command shortcut doesn't need to be pinned to the desktop.
 
+If enabled, the command result broadcast (see [[Command Execution via Broadcast Intent]]) is also sent to KWGT. Be aware command results will come asynchronously and may mix with results from other commands being executed, so you need to verify the response is the expected by checking the variables.
+
 
 ## Example Widget: SOC Gauge
 
