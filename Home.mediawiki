@@ -3,7 +3,7 @@
 * [[History]]
 
 * [[Update Broadcast Intent data]]
-* [[SendCommand Broadcast Intent data]]
+* [[Command Execution via Broadcast Intent]]
 
 == Extras ==
 
