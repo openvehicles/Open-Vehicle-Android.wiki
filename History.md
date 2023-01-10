@@ -2,6 +2,14 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 4.1.2 (2023-01-07)
+
+  * Option to disable OpenChargeMap
+  * OCM API call blocking period in case of server/connection errors
+  * Fix notifications on Android 13
+  * Explain permissions needed as necessary
+  * General fixes & optimizations
+
 # Version 4.0.0 (2022-12-24)
 
   * SOC gauge widget
