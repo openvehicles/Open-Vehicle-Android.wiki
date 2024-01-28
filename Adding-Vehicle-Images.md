@@ -28,9 +28,9 @@ Image files are all placed in `res/drawable_nodpi`, names need to follow this co
 
 ## Example
 
-1. [car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/res/drawable-nodpi/car_env200_white.png)
-2. [ol_car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/res/drawable-nodpi/ol_car_env200_white.png)
-3. [map_car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/res/drawable-nodpi/map_car_env200_white.png)
+1. [car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/res/drawable-nodpi/car_env200_white.png)
+2. [ol_car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/res/drawable-nodpi/ol_car_env200_white.png)
+3. [map_car_env200_white.png](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/res/drawable-nodpi/map_car_env200_white.png)
 
 
 ## Additional Overlays
@@ -41,15 +41,15 @@ These overlays are applied onto the outline image, so they need to match the dim
 
 Example:
 
-* [Twizy outline](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/res/drawable-nodpi/ol_car_twizy.png)
-* [Twizy charge overlay](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/res/drawable-nodpi/ol_car_twizy_chargeport.png)
+* [Twizy outline](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/res/drawable-nodpi/ol_car_twizy.png)
+* [Twizy charge overlay](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/res/drawable-nodpi/ol_car_twizy_chargeport.png)
 
 
 ## Code Integration
 
-1. Add the set of main image names (with extension removed) to the string array `sAvailableColors` in module `ui/Settings/CarEditorFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/settings/CarEditorFragment.java#L298
-2. Add the outline image case to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L543
-3. If any, add functional overlays to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L841
-4. Add the map icon case to method `update()` in `ui/FragMap.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/ui/FragMap.java#L523
-5. Add the map icon case to method `onMessageReceived()` in `receiver/MyGcmListenerService.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/OpenVehicleApp/src/main/java/com/openvehicles/OVMS/receiver/MyGcmListenerService.java#L135
+1. Add the set of main image names (with extension removed) to the string array `sAvailableColors` in module `ui/Settings/CarEditorFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/settings/CarEditorFragment.java#L298
+2. Add the outline image case to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L514
+3. If any, add functional overlays to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L807
+4. Add the map icon case to method `update()` in `ui/FragMap.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/FragMap.java#L517
+5. Add the map icon case to method `onMessageReceived()` in `receiver/MyGcmListenerService.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/receiver/MyFirebaseMessagingService.java#L155
 
