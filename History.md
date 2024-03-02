@@ -2,6 +2,13 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 4.4.1 (2024-03-02)
+
+  * Migration to Firebase Cloud Messaging
+  * Add VW e-Up charger settings (for firmware 3.3.004)
+  * Charge dialog enhancements, 
+  * General fixes & optimizations
+
 # Version 4.1.2 (2023-01-07)
 
   * Option to disable OpenChargeMap
