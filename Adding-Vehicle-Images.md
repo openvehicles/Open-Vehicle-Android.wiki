@@ -47,9 +47,8 @@ Example:
 
 ## Code Integration
 
-1. Add the set of main image names (with extension removed) to the string array `sAvailableColors` in module `ui/Settings/CarEditorFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/settings/CarEditorFragment.java#L298
-2. Add the outline image case to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L514
-3. If any, add functional overlays to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.java#L807
-4. Add the map icon case to method `update()` in `ui/FragMap.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/FragMap.java#L517
-5. Add the map icon case to method `onMessageReceived()` in `receiver/MyGcmListenerService.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/receiver/MyFirebaseMessagingService.java#L155
-
+1. Add the set of main image names (with extension removed) to the string array `availableColors` in module `ui/Settings/CarEditorFragment.kt`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/settings/CarEditorFragment.kt#L282
+2. Add the outline image case to method `updateCarBodyView()` in `ui/CarFragment.java`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.kt#L604
+3. If any, add functional overlays to method `updateCarBodyView()` in `ui/CarFragment.kt`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.kt#L918
+4. If you need to disable some image containers altogether, add a case to method `setupCarType()` in `ui/CarFragment.kt`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/CarFragment.kt#L83
+5. Add the map icon case to method `update()` in `ui/MapFragment.kt`: https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/ui/MapFragment.kt#L471
