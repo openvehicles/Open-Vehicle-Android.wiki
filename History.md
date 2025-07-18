@@ -12,6 +12,8 @@ To install an App from an APK file, you need to allow installing from "unknown s
   * Add VW e-Up charger settings (needs firmware >=3.3.004)
   * General fixes & optimizations
 
+Note: if you encounter serious issues with the new UI, you can switch back to the old UI in the App global settings dialog. You'll need to fully terminate and restart the App to have this take effect.
+
 # Version 4.4.1 (2024-03-02)
 
   * Migration to Firebase Cloud Messaging
