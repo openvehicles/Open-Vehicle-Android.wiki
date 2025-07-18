@@ -2,6 +2,16 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 5.1.0 (2025-07-18)
+
+  * New vehicles: Hyundai Ioniq5, Kia EV6, Energica Motorcycles, 
+  * Redesigned user interface
+  * Finnish translation
+  * Customizable quick action buttons incl. custom command support
+  * Extended Smart EQ feature support
+  * Add VW e-Up charger settings (needs firmware >=3.3.004)
+  * General fixes & optimizations
+
 # Version 4.4.1 (2024-03-02)
 
   * Migration to Firebase Cloud Messaging
