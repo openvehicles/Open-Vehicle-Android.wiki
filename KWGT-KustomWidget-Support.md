@@ -40,9 +40,9 @@ If enabled, the command result broadcast (see [[Command Execution via Broadcast 
 
 The example widget displays the current SOC level as a 120° analog gauge and the charging status by a small battery icon below the gauge.
 
-![KWGT SOC Gauge](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/OpenVehicleApp/extras/KWGT/SOC-Gauge_1.png)
+![KWGT SOC Gauge](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/app/extras/KWGT/SOC-Gauge_1.png)
 
-* Download widget definition: [SOC_Gauge_1.kwgt.zip](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/OpenVehicleApp/extras/KWGT/SOC_Gauge_1.kwgt.zip)
+* Download widget definition: [SOC_Gauge_1.kwgt.zip](https://raw.githubusercontent.com/openvehicles/Open-Vehicle-Android/master/app/extras/KWGT/SOC_Gauge_1.kwgt.zip)
   * Note: to import the widget definition into KWGT, you need to remove the `.zip` extension after downloading to your device.
 
 The analog gauge is created from an SVG for the scale (created using the [Inkscape Knob Scale Generator plugin](https://inkscape.org/~sincoon/%E2%98%85knob-scale-generator) by [Artyom Sinitsin](https://inkscape.org/~sincoon/)) and a red rounded rectangle for the pointer.
