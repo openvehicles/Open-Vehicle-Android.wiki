@@ -2,6 +2,19 @@ Note: you can download the APK files of the current and previous releases from: 
 
 To install an App from an APK file, you need to allow installing from "unknown sources" in your Android security configuration.
 
+# Version 5.2.4 (2026-07-18)
+
+  * Home screen per vehicle button reordering & colorizing
+  * Extended charge & park time info
+  * Add NIU MQi GT vehicle images
+  * New "Scheduled Command" widget
+  * Climate Schedule Quick Action (replacing "Timer" and "Days" quick actions, needs firmware 3.3.006)
+  * smart EQ: features cleanup, new DDT4all quick action, "stop restart" from climate menu
+  * TPMS mapping & display rework (needs firmware 3.3.006)
+  * Enable ClimateControl for Volt/Ampera, BoltEv/AmperaE
+  * Russian localization
+
+
 # Version 5.1.0 (2025-07-18)
 
   * New vehicles: Hyundai Ioniq5, Kia EV6, Energica Motorcycles, 
