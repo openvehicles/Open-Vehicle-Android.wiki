@@ -108,6 +108,7 @@
 | DoubleArray | car_tpms_temp | 45,46,44,45 |
 | DoubleArray | car_tpms_health | 100,99,84,97 |
 | IntArray | car_tpms_alert | 0,0,1,0 |
+| IntArray | car_tpms_mapping | 0,1,2,3 |
 | Float | car_tripmeter | 123.11 |
 | Float | car_energyused | 12.4 |
 | Float | car_energyrecd | 1.8 |
@@ -115,9 +116,13 @@
 | Boolean | car_valetmode | false |
 | String | car_vin | 123456789 |
 | Integer | server_carsconnected | 1 |
+| String | car_net_type | wifi |
+| Integer | car_wifi_bars | 4 |
+
+_Note: this list is incomplete, for the full set of currently supported fields see [fun getBroadcastData() in CarData.kt](https://github.com/openvehicles/Open-Vehicle-Android/blob/master/app/src/main/java/com/openvehicles/OVMS/entities/CarData.kt#L1204)_
 
 
-### Renault Twizy specific
+## Renault Twizy specific
 
 | Type | Name | Example |
 | ---- | ---- | ------- |
@@ -128,7 +133,7 @@
 | Integer | rt_cfg_applied | 1 |
 
 
-### KWGT KustomWidget
+# KWGT KustomWidget
 
 KustomWidget gets basically the same variables as described above, with these caveats:
 
